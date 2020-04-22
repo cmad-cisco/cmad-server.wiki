@@ -1,0 +1,1 @@
+![](https://github.com/cmad-cisco/cmad-server/blob/master/architecture.png)
